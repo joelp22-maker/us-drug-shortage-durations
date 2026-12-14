@@ -1,0 +1,9 @@
+therapeutic_category,shortages,median_days,shortest_days,longest_days
+Pediatric,43,1335,1318,1402
+Neurology,41,1335,1050,1335
+Psychiatry,40,1335,1318,1335
+Cardiovascular,12,3188,3164,3213
+Pulmonary/Allergy,3,1402,1402,1402
+Antiviral,2,580,580,580
+Anti-Infective,1,2325,2325,2325
+Ophthalmology,1,1768,1768,1768
